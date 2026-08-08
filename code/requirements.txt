@@ -1,0 +1,7 @@
+requests
+python-nmap
+chromadb
+streamlit
+ollama
+lxml
+paramiko
